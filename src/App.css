@@ -1,0 +1,272 @@
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Header */
+.squad-header {
+  text-align: center;
+  padding: 2rem 1rem;
+  background-color: #fff;
+}
+
+.squad-header h1 {
+  font-size: 2rem;
+  color: #222;
+}
+
+.squad-header h4 {
+  font-size: 1.2rem;
+  color: #666;
+}
+
+/* Main Page */
+.squad-mainpage {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.squad-mainpage h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.squad-mainpage p {
+  font-size: 1rem;
+}
+
+/* Card Section */
+.land-card-box {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 2rem 1rem;
+}
+
+.all-cards-box-1,
+.all-cards-box-2 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.squad-boxcard-1,
+.squad-boxcard-2,
+.squad-boxcard-3,
+.squad-boxcard-4,
+.squad-boxcard-2-1 {
+  flex: 1 1 100%;
+  max-width: 100%;
+}
+
+.squad-card {
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+/* Centre Page */
+.squad-centre-page {
+  padding: 2rem 1rem;
+}
+
+.squad-centre-text h4 {
+  text-align: center;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.squad-centre-option {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.squad-centre-box {
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.squad-centre-btn-2 {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+/* About Page */
+.squad-about-page {
+  padding: 2rem 1rem;
+}
+
+.squad-about-option {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.squad-about-text h4 {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+.squad-about-text h2 {
+  font-size: 1.4rem;
+  margin: 0.5rem 0;
+}
+
+.squad-about-text p {
+  font-size: 1rem;
+}
+
+/* Client Page */
+.squad-clint-page {
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.squad-clint-box {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.squad-clint-card,
+.squad-clint-card-1,
+.squad-clint-card-2 {
+  height: 150px;
+  background-color: #eee;
+  border-radius: 8px;
+}
+
+/* Client Text */
+.squad-clint-text h1 {
+  font-size: 2rem;
+  margin: 0.5rem 0;
+}
+
+/* Client Question */
+.squad-clint-question {
+  padding: 1rem;
+}
+
+.squad-clint-ques-box h1 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.squad-clint-ques-box p {
+  font-size: 1rem;
+}
+
+/* Testimonials */
+.testimonials {
+  padding: 2rem 1rem;
+  background-color: #fff;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.testimonial-card {
+  background-color: #f0f0f0;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.author-image img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+/* Footer Contact */
+.squad-footer {
+  padding: 2rem 1rem;
+  background-color: #222;
+  color: #fff;
+}
+
+.main-header h2 {
+  font-size: 1.5rem;
+}
+
+.contact-box {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact-info h3 {
+  font-size: 1.2rem;
+}
+
+.contact-icon h4 {
+  font-size: 1rem;
+}
+
+.contact-icon p {
+  font-size: 0.9rem;
+}
+
+/* Media Queries */
+@media (min-width: 768px) {
+  .squad-boxcard-1,
+  .squad-boxcard-2,
+  .squad-boxcard-3,
+  .squad-boxcard-4,
+  .squad-boxcard-2-1 {
+    flex: 1 1 45%;
+    max-width: 45%;
+  }
+
+  .squad-centre-option {
+    flex-direction: row;
+  }
+
+  .squad-about-option {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .squad-clint-box {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .testimonial-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .contact-box {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
